@@ -1,0 +1,21 @@
+# Local / venv — chạy: python -m pip install -r requirements.txt
+# Pin numpy 2.x + tái cài pandas/sklearn nếu gặp "numpy.dtype size changed"
+numpy>=2.0.0
+pandas>=2.2.2
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib
+seaborn
+jupyterlab
+notebook
+openpyxl
+xlrd
+pyarrow
+ipykernel
+underthesea>=6.0.0
+emoji>=2.0.0
+torch>=2.1.0
+transformers>=4.36.0
+accelerate>=0.26.0
+safetensors>=0.4.0
+# pyvi: tùy chọn, underthesea đã đủ cho notebook này

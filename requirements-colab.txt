@@ -1,0 +1,6 @@
+# Google Colab — chạy SAU bước đồng bộ numpy trong cell pip notebook.
+# Cell pip đã force-reinstall numpy/pandas/scipy/sklearn trước; file này chỉ thêm NLP stack.
+underthesea>=6.0.0
+emoji>=2.0.0
+accelerate>=0.26.0
+safetensors>=0.4.0
